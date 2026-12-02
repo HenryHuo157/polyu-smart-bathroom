@@ -2,6 +2,8 @@
 
 網站在 `docs/`，入口為 `docs/index.html`。可直接雙擊開啟，也可作靜態網站部署。舊的 `mui-bath-final.html` 網址會轉到新首頁。
 
+[全部衛浴指南](docs/guides.html) 包含五個獨立主題。全站採用白底、暖石色及襯線標題，並共用導覽和頁尾。[關於沐界](docs/about.html) 說明課堂項目、資料來源和畫冊的用法。首頁的浴室以 Blender 原創製作，屬空間示意。
+
 | 內容 | 項目依據 | 網頁 |
 |---|---|---|
 | 選購比較 | #16、#21、#28、#29；TOTO P01／P02、KOHLER P03／P04 | [選購比較](docs/smart-toilet-guide.html) |
