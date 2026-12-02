@@ -159,6 +159,10 @@ details p { margin-top: .5rem; }
 .related a span { display: block; color: var(--accent); font-size: .75rem; }
 .feature-grid { display: grid; grid-template-columns: 1.1fr minmax(0, .9fr); gap: 1.8rem; align-items: start; }
 .feature-grid h3:first-child { margin-top: 0; }
+.type-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.type-photos figure { min-width: 0; }
+.type-photos img { width: 100%; aspect-ratio: 1; object-fit: contain; background: var(--paper); }
+.type-photos figcaption { font-size: .75rem; margin-top: .4rem; }
 .diagram { background: var(--paper); border: 1px solid var(--line); padding: .55rem; }
 .diagram figcaption { margin: .5rem .25rem .1rem; font-size: .79rem; }
 .model-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem 1.5rem; margin-block: 1.2rem .8rem; }
